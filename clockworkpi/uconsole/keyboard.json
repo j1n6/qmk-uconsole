@@ -54,6 +54,7 @@
     "usb": {
         "device_version": "1.0.0",
         "pid": "0x0000",
+        "polling_interval": 8,
         "vid": "0xFEED"
     },
     "layouts": {
